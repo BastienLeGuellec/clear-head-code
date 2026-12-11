@@ -2,11 +2,11 @@
 
 Reproducibility package for:
 
-> **LLM-generated lay summaries improve patient satisfaction but not objective
-> comprehension of radiology reports: a randomized controlled trial**
+> **Objective vs Subjective Comprehension of Large Language Model–Generated Brain MRI Report Summaries: A Randomized Controlled Trial**
 > Le Guellec B, Bentegeac R, Tran VT, El Homsi M, Amouyel P, Hacein-Bey L, Pruvo JP,
 > Kuchcinski G\*, Hamroun A\* 
 
+Full pre-registered protocol at https://clinicaltrials.gov/study/NCT07310394
 ---
 
 ## Repository structure
